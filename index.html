@@ -39,7 +39,7 @@
             border-radius: 50%;
             pointer-events: none;
             animation: floatSparkle 1.5s infinite linear;
-            z-index: 1001;
+            z-index: 2001;
         }
 
         @keyframes floatSparkle {
@@ -62,7 +62,6 @@
             margin-bottom: 5px;
         }
 
-        /* تصميم النافذة المنبثقة (Modal) */
         .modal-overlay {
             position: fixed;
             top: 0;
@@ -240,20 +239,21 @@
         }
 
         .qa-block {
-            background: #fffafb;
-            border: 1px dashed var(--pink-main);
-            border-radius: 10px;
-            padding: 12px;
-            margin-bottom: 12px;
+            background: #ffffff;
+            margin-bottom: 16px;
         }
 
         .question {
             font-weight: bold;
             color: var(--pink-deep);
+            background: #fff5f7;
+            padding: 10px 14px;
+            border-radius: 10px;
             margin-bottom: 6px;
             display: flex;
-            align-items: flex-start;
+            align-items: center;
             font-size: 0.95rem;
+            border: 1px solid rgba(255, 105, 180, 0.15);
         }
 
         .question::before {
@@ -263,14 +263,13 @@
         }
 
         .answer {
-            padding-right: 10px;
-            border-right: 3px solid #10b981;
             color: #1e3a8a;
             background: #f0fdf4;
-            padding: 8px 12px;
-            border-radius: 6px;
+            padding: 10px 14px;
+            border-radius: 10px;
             font-size: 0.95rem;
             word-break: break-word;
+            border-right: 4px solid #10b981;
         }
 
         .info-box {
@@ -298,73 +297,117 @@
 </head>
 <body>
 
-    <!-- النافذة المنبثقة التفاعلية -->
+    <!-- النافذة المنبثقة التفاعلية لمرام -->
     <div id="msgModal" class="modal-overlay">
         <div class="modal-box">
             <div class="apology-text">
-                🐾 مرمري الغالية، كُلش اعتذر منچ حبيبتي لأن مشيت على حچيچ وابتعدت هالفترة وماتواصلت وياچ. ردتچ تصفين بالج للدراسة وما أشغلچ، بس ما عبالي الأيام راح تمر هلكد ثقيلة وبلا طعم وبدون ما أطمن على قطتي الشاطرة. أدري بيچ بطلة وسباعية وماتخافين من الوزاري، وأنا وياچ خطوة بخطوة وما أعوفچ أبد. يلا عيوني، عوفي الزعل على صفحة وتعالي نضمن الـ 100 سوية! 🐾
+                🐾 مرمري الغالية، كُلش اعتذر منچ حبيبتي لأن مشيت على حچيچ وابتعدت هالفترة وماتواصلت وياچ. ردتچ تصفين بالج للدراسة وما أشغلچ، بس ما عبالي الأيام راح تمر هلكد ثقيلة وبلا طعم وبدون ما أطمن على قطتي الشاطرة. أدري بيچ بطلة وسباعية وماتخافين من الوزاري، وأني وياچ خطوة بخطوة وما أعوفچ أبد. يلا عيوني، عوفي الزعل على صفحة وتعالي نضمن الـ 100 سوية! 🐾
                 <span class="english-love">"You are my prefix, my suffix, and the only correct answer to all my questions, my smart kitty! 🐱"</span>
             </div>
-            <button class="close-modal-btn" onclick="closeModal()">قريتها 💖</button>
+            <button class="close-modal-btn" onclick="closeModal()">قريتها  💖</button>
         </div>
     </div>
 
     <header>
-        <h1>أحلى و اكيت مرمر بهادنيا مياووو🐾 </h1>
-        <button class="open-msg-btn" onclick="openModal()">إفتح الرسالة 💌</button>
+        <h1>أحلى و اكيت مرمر بهادنيا مياووو🐾</h1>
+        <button class="open-msg-btn" onclick="openModal()">قراءة الرسالة المنبثقة مجدداً 💌</button>
     </header>
 
     <main>
         <nav class="nav-tabs">
-            <button class="tab-btn active" onclick="switchTab('tab1')">🐾 ربط الأزمنة والصفات</button>
-            <button class="tab-btn" onclick="switchTab('tab2')">🐾 الضرورة والـ Used to</button>
-            <button class="tab-btn" onclick="switchTab('tab3')">🐾 التعاريف وIF والمنقول</button>
-            <button class="tab-btn" onclick="switchTab('tab4')">🐾 قطع الكتاب (1-5)</button>
-            <button class="tab-btn" onclick="switchTab('tab5')">🐾 الإملاء والأسقاطات</button>
+            <button class="tab-btn active" onclick="switchTab('tab1')">🐾 ربط الأزمنة والصفات والعبارات</button>
+            <button class="tab-btn" onclick="switchTab('tab2')">🐾 الضرورة والـ Used to والسببي</button>
+            <button class="tab-btn" onclick="switchTab('tab3')">🐾 التعاريف وIF والمنقول والندم</button>
+            <button class="tab-btn" onclick="switchTab('tab4')">🐾 قطع الكتاب الشاملة (1-5)</button>
+            <button class="tab-btn" onclick="switchTab('tab5')">🐾 الإملاء والأسقاطات الكاملة</button>
         </nav>
 
         <!-- الوحدة الأولى -->
         <section id="tab1" class="content-section active">
-            <h2>الوحدة الأولى: أدوات ربط الماضي والصفات والعبارات الكمية</h2>
+            <h2>الوحدة الأولى: أدوات ربط الماضي، الصفات، الأفعال العبارية والكميات</h2>
             <div class="card">
-                <h3>1. أدوات الربط بين الماضي البسيط والمستمر</h3>
+                <h3>1. أدوات الربط بين الماضي البسيط والمستمر (Past Simple & Continuous)</h3>
                 <div class="qa-block">
-                    <div class="question">قاعدة (While / As): يتبعها ماضي مستمر [was/were + v-ing] والجملة المقابلة ماضي بسيط[cite: 3].</div>
-                    <div class="answer">وزاري: While Ali (have) a shower, somebody (knock) at the front door. <br><strong>الحل: was having / knocked</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: While Ali (have) a shower, somebody (knock) at the front door.</div>
+                    <div class="answer">الجواب: <strong>was having / knocked</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">قاعدة (When / And): يتبعها ماضي بسيط والجملة المقابلة ماضي مستمر[cite: 3].</div>
-                    <div class="answer">وزاري: I (think) about you and then you (ring) me. <br><strong>الحل: was thinking / rang</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: I (think) about you and then you (ring) me.</div>
+                    <div class="answer">الجواب: <strong>was thinking / rang</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري: A thief (take) our clothes while we (swim). <br><strong>الحل: took / were swimming</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: A thief (take) our clothes while we (swim).</div>
+                    <div class="answer">الجواب: <strong>took / were swimming</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري: Luckily, Sharifa didn't drive very fast. The child ran into the road. (Join use "when") <br><strong>الحل: Luckily, Sharifa wasn't driving very fast when the child ran into the road.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: Luckily, Sharifa didn't drive very fast. The child ran into the road. (Join use "when")</div>
+                    <div class="answer">الجواب: <strong>Luckily, Sharifa wasn't driving very fast when the child ran into the road.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: She (tell) us to be quiet as we (make) too much noise.</div>
+                    <div class="answer">الجواب: <strong>told / were making</strong></div>
                 </div>
 
-                <h3>2. الاختيار بين صفات (ed / ing)</h3>
+                <h3>2. الاختيار بين صفات (ed / ing) مياو</h3>
                 <div class="qa-block">
-                    <div class="question">القاعدة: نختار (ed) للعاقل بوجود حرف جر أو أداة بعدها مباشرة، و(ing) لغير العاقل أو عاقل بدون حرف جر[cite: 3].</div>
-                    <div class="answer">
-                        وزاري: She is not very (interested / interested) in fashion. <br><strong>الحل: interested</strong>[cite: 3].
-                        <br>وزاري: I saw a very (excited / exciting) film on TV last night. <br><strong>الحل: exciting</strong>[cite: 3].
-                        <br>وزاري: This book is very (bored / boring). <br><strong>الحل: boring</strong>[cite: 3].
-                    </div>
+                    <div class="question">سؤال وزاري: She is not very (interested / interesting) in fashion. She prefers books and music.</div>
+                    <div class="answer">الجواب: <strong>interested</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: I saw a very (excited / exciting) film on TV last night.</div>
+                    <div class="answer">الجواب: <strong>exciting</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: This book is very (bored / boring). I fall asleep whenever I try to read it.</div>
+                    <div class="answer">الجواب: <strong>boring</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: We were very (frightened / frightening) when our car broke down in the desert.</div>
+                    <div class="answer">الجواب: <strong>frightened</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: He's a very (interested / interesting) person. He has lots of great stories to tell.</div>
+                    <div class="answer">الجواب: <strong>interesting</strong></div>
                 </div>
 
                 <h3>3. الاختيار بين الصفة (ful) والظرف (fully)</h3>
                 <div class="qa-block">
-                    <div class="question">القاعدة: fully للتصريف الثالث أو الفعل الرئيسي، وful للاسم أو أفعال الكينونة المتأخرة[cite: 3].</div>
-                    <div class="answer">وزاري: The story was (beautiful / beautifully) written. <br><strong>الحل: beautifully</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: The story was (beautiful / beautifully) written.</div>
+                    <div class="answer">الجواب: <strong>beautifully</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: He drives the car (careful / carefully).</div>
+                    <div class="answer">الجواب: <strong>carefully</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: The picture was (beautiful / beautifully) painted.</div>
+                    <div class="answer">الجواب: <strong>beautifully</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: We all dream of living (peaceful / peacefully) together.</div>
+                    <div class="answer">الجواب: <strong>peacefully</strong></div>
                 </div>
 
-                <h3>4. العبارات الكمية والعبارية</h3>
+                <h3>4. الأفعال العبارية (Phrasal Verbs) وموضوع الكميات</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري: Most smokers (take up / it) as teenagers. (Correct order) <br><strong>الحل: take it up</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: Most smokers (take up / it) as teenagers. (Put in correct order)</div>
+                    <div class="answer">الجواب: <strong>take it up</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري: How (much / many) exercise does he take a week? <br><strong>الحل: much</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: Smoking is terrible. You should / give up / it.</div>
+                    <div class="answer">الجواب: <strong>give it up</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: How (much / many) exercise does he take a week?</div>
+                    <div class="answer">الجواب: <strong>much</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: How (much / many) times a week do you wash your hair?</div>
+                    <div class="answer">الجواب: <strong>many</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: There's only (a few / a little) orange juice left in the bottle.</div>
+                    <div class="answer">الجواب: <strong>a little</strong></div>
                 </div>
             </div>
         </section>
@@ -373,30 +416,80 @@
         <section id="tab2" class="content-section">
             <h2>الوحدة الثانية: الضرورة، التوقعات، الأفعال السببية والـ Used to</h2>
             <div class="card">
-                <h3>1. أدوات الضرورة والمنع</h3>
-                <div class="info-box">
-                    • المثبت [must/have to/need to] للأمور الإلزامية كأحزمة الأمان والسرعة المقررة[cite: 3]. <br>• المنع [mustn't] للممنوعات كالتدخين في مراكز الشرطة[cite: 3].
+                <h3>1. أدوات الضرورة والمنع (Necessity & Prohibition)</h3>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: When you get in a car, you (have to / mustn't) put on your seat belt.</div>
+                    <div class="answer">الجواب: <strong>have to</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري: Please put out your cigarette. You (must / mustn't) smoke in the police station. <br><strong>الحل: mustn't</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري: There's petrol in the car, so you (have to / needn't) go to the petrol station.</div>
+                    <div class="answer">الجواب: <strong>needn't</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: You're driving too fast! You (must / don't have to) slow down.</div>
+                    <div class="answer">الجواب: <strong>must</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: Please put out your cigarette. You (must / mustn't) smoke in the police station.</div>
+                    <div class="answer">الجواب: <strong>mustn't</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: You (needn't / must) pick me up in the car - I'll get the bus.</div>
+                    <div class="answer">الجواب: <strong>needn't</strong></div>
                 </div>
 
-                <h3>2. التوقعات (Expectations)</h3>
+                <h3>2. التوقعات (Expectations) والطلبات المهذبة</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري: I've studied hard for the test, so I think I'll pass. <br><strong>الحل: So I should pass.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: You have always wanted to fly. I think you will like the Air Force. (Expectation)</div>
+                    <div class="answer">الجواب: <strong>You should like the Air Force.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: I've studied hard for the test, so I think I'll pass. (Expectation)</div>
+                    <div class="answer">الجواب: <strong>So I should pass.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: You like exercising, so I don't think you'll have trouble getting fit. (Expectation)</div>
+                    <div class="answer">الجواب: <strong>So you shouldn't have trouble getting fit.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: See your ticket. (Polite Request)</div>
+                    <div class="answer">الجواب: <strong>May I see your ticket, please?</strong></div>
                 </div>
 
-                <h3>3. الأفعال السببية (have, get, make)</h3>
+                <h3>3. الأفعال السببية (Causative Verbs: have, get, make)</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري: He asked somebody to cut his hair. (Use: have) <br><strong>الحل: He had his hair cut.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: A photographer took her picture. (Use: have)</div>
+                    <div class="answer">الجواب: <strong>She had her picture taken.</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري: The leaves fell because of the wind. (Use: make) <br><strong>الحل: The wind made the leaves fall.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: He asked somebody to cut his hair. (Use: have)</div>
+                    <div class="answer">الجواب: <strong>He had his hair cut.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: The leaves fell because of the wind. (Use: make)</div>
+                    <div class="answer">الجواب: <strong>The wind made the leaves fall.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: He looked outside because he heard a noise. (Use: make)</div>
+                    <div class="answer">الجواب: <strong>A noise made him look outside.</strong></div>
                 </div>
 
-                <h3>4. قاعدة (Used to) والمقارنة</h3>
+                <h3>4. قاعدة اعتاد على (Used to) والمقارنة</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري: (Life / fast) (Use than) <br><strong>الحل: Life is faster than it used to be.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: She (smoke), but she (give) up a few years ago. (Used to & simple tense)</div>
+                    <div class="answer">الجواب: <strong>She used to smoke / gave up</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: I (play) football a lot, but I (not play) very much now.</div>
+                    <div class="answer">الجواب: <strong>I used to play / don't play</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: (Life / fast) (Use than)</div>
+                    <div class="answer">الجواب: <strong>Life is faster than it used to be.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: Doctors are (good / better) trained than they used to be.</div>
+                    <div class="answer">الجواب: <strong>better</strong></div>
                 </div>
             </div>
         </section>
@@ -405,78 +498,147 @@
         <section id="tab3" class="content-section">
             <h2>الوحدة الثالثة: التعاريف، قواعد IF، الندم والكلام المنقول</h2>
             <div class="card">
-                <h3>1. تعاريف المهن</h3>
+                <h3>1. تعاريف المهن (Definitions)</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري: Define a nurse. <br><strong>الحل: A nurse is someone who looks after sick people.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: Define a nurse. (Use: looks after sick people)</div>
+                    <div class="answer">الجواب: <strong>A nurse is someone who looks after sick people.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: Define a secretary. (Use: does general office work)</div>
+                    <div class="answer">الجواب: <strong>A secretary is someone who does general office work.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: Define a lifeguard. (Use: responsible for the safety of swimmers)</div>
+                    <div class="answer">الجواب: <strong>A lifeguard is someone who is responsible for the safety of swimmers.</strong></div>
                 </div>
 
-                <h3>2. حالات IF الشرطية</h3>
+                <h3>2. حالات IF الشرطية الأربعة (If Conditionals)</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري (حالة 2): If I had lots of money, I (buy) a racehorse. <br><strong>الحل: would buy</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري (حالة 1): If she (not apply) for a scholarship, of course she (not get) one.</div>
+                    <div class="answer">الجواب: <strong>doesn't apply / won't get</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري (حالة 3): If I hadn't had the operation, I (die). <br><strong>الحل: would have died</strong>[cite: 3].</div>
+                    <div class="question">سؤال وزاري (حالة 2): If I had lots of money, I (buy) a racehorse.</div>
+                    <div class="answer">الجواب: <strong>would buy</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري (حالة 3): If I hadn't had the operation, I (die).</div>
+                    <div class="answer">الجواب: <strong>would have died</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري (حالة 3): If we (look) at the map, we wouldn't have got lost.</div>
+                    <div class="answer">الجواب: <strong>had looked</strong></div>
                 </div>
 
-                <h3>3. أسلوب الندم والمنقول</h3>
+                <h3>3. أسلوب الندم (Regret) والكلام المنقول (Reported Speech)</h3>
                 <div class="qa-block">
-                    <div class="question">وزاري (ندم): Unfortunately, I lost my phone. (Regret "If only") <br><strong>الحل: If only I hadn't lost my phone.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: Unfortunately, I lost my phone, so I couldn't call Ali. (Regret)</div>
+                    <div class="answer">الجواب: <strong>If only I hadn't lost my phone.</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">وزاري (منقول): "Where are you from?" (Reported question) <br><strong>الحل: She asked me where I was from.</strong>[cite: 3]</div>
+                    <div class="question">سؤال وزاري: Unfortunately, he fell over during the race. That's why he didn't win. (Regret: I wish)</div>
+                    <div class="answer">الجواب: <strong>I wish he hadn't fallen over during the race.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: "Where are you from?" (Reported question)</div>
+                    <div class="answer">الجواب: <strong>She asked me where I was from.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال وزاري: "Do you still like the job?" (Reported question)</div>
+                    <div class="answer">الجواب: <strong>She asked me if I still liked the job.</strong></div>
                 </div>
             </div>
         </section>
 
-        <!-- قطع الكتاب -->
+        <!-- قطع الكتاب الشاملة -->
         <section id="tab4" class="content-section">
-            <h2>قطع الكتاب المطلوبة والشاملة لجميع الوحدات (1-5)</h2>
+            <h2>قطع الكتاب المطلوبة والشاملة لجميع الوحدات (1-5) مياو</h2>
             <div class="card">
-                <h3>الوحدة الأولى: قطعة عمار</h3>
+                <h3>الوحدة الأولى: قطعة عمار (الهيكل الخارجي)</h3>
                 <div class="qa-block">
-                    <div class="question">How did Ammar hurt himself?</div>
-                    <div class="answer">ج: He jumped off a bridge and hit the bottom as the river wasn't deep enough.[cite: 3]</div>
+                    <div class="question">سؤال: How did Ammar hurt himself?</div>
+                    <div class="answer">الجواب: <strong>He jumped off a bridge and hit the bottom as the river wasn't deep enough.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال: What technology did the doctors want to try with Ammar?</div>
+                    <div class="answer">الجواب: <strong>An exoskeleton (الهيكل الخارجي).</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال: Why did Ammar feel more motivated to continue his treatment?</div>
+                    <div class="answer">الجواب: <strong>Because he was making great progress.</strong></div>
                 </div>
 
-                <h3>الوحدة الثانية والثالثة: رمزي ونجلة</h3>
+                <h3>الوحدة الثانية والثالثة: الدكتور رمزي والبطلة نجلة</h3>
                 <div class="qa-block">
-                    <div class="question">How did Najla win the Paralympic gold medal?</div>
-                    <div class="answer">ج: She beat the Tokyo 2020 champion 3-1.[cite: 3]</div>
+                    <div class="question">سؤال: What does Dr Ramzi argue that many illnesses are due to?</div>
+                    <div class="answer">الجواب: <strong>He argues that many illnesses are due to bad habits.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال: What happened to Najla as a result of the bomb attack?</div>
+                    <div class="answer">الجواب: <strong>She lost much of her right arm and both legs.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال: How did Najla win the Paralympic gold medal?</div>
+                    <div class="answer">الجواب: <strong>She beat the Tokyo 2020 champion 3-1.</strong></div>
                 </div>
 
-                <h3>الوحدة الخامسة: سميرة المحمود</h3>
+                <h3>الوحدة الخامسة: مترجمة المؤتمرات سميرة المحمود</h3>
                 <div class="qa-block">
-                    <div class="question">Why do interpreters need to read about the subject beforehand?</div>
-                    <div class="answer">ج: To be familiar with the technical terms.[cite: 3]</div>
+                    <div class="question">سؤال: Why do interpreters need to read about the subject beforehand?</div>
+                    <div class="answer">الجواب: <strong>To be familiar with the technical terms.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال: What is the box-like room where interpreters work called?</div>
+                    <div class="answer">الجواب: <strong>The booth (الكشك).</strong></div>
                 </div>
             </div>
         </section>
 
-        <!-- الإملاء والأسقاطات -->
+        <!-- الإملاء والأسقاطات الطبية -->
         <section id="tab5" class="content-section">
-            <h2>قسم الإملاء، الأسقاطات والنصائح الصحية العشرة</h2>
+            <h2>قسم الإملاء، الأسقاطات الطبية الهامة، والنصائح الصحية العشرة</h2>
             <div class="card">
-                <h3>1. المفاصل والمعالجات داخل وخارج الجسم</h3>
+                <h3>1. المفاصل والمعالجات داخل وخارج الجسم (Joints & Treatments)</h3>
                 <div class="info-box">
-                    • الذراع: wrist, elbow, shoulder[cite: 3]. <br>• الساق: knee, ankle[cite: 3]. <br>• المعالجات: bandage, cream, medicine, plaster, pills[cite: 3].
+                    • مفاصل الذراع (Joints in the arm): <strong>wrist, elbow, shoulder</strong>.
+                    <br>• مفاصل الساق (Joints in the leg): <strong>knee, ankle</strong>.
+                    <br>• المعالجات (Treatment): <strong>bandage, cream, medicine, plaster, pills</strong>.
+                    <br>• داخل وخارج الجسم: <strong>blood, bones, heart, skin, stomach</strong>.
                 </div>
 
                 <h3>2. البادئات النافية للصفات (Prefixes)</h3>
                 <div class="info-box">
-                    • moral -> immoral / possible -> impossible[cite: 3] <br>• legal -> illegal / regular -> irregular[cite: 3] <br>• شواذ: popular -> unpopular[cite: 3].
+                    • moral -> immoral / possible -> impossible
+                    <br>• legal -> illegal / regular -> irregular
+                    <br>• شواذ هامة جداً لمرام: popular -> unpopular / pleasant -> unpleasant.
                 </div>
 
-                <h3>3. الأسقاطات الطبية الهامة</h3>
+                <h3>3. الأسقاطات والتعاريف الطبية والوزارية الشاملة</h3>
                 <div class="qa-block">
-                    <div class="question">I can't swallow. I have a sore ________. <br><strong>الحل: throat</strong>[cite: 3]</div>
+                    <div class="question">سؤال إسقاط: I can't swallow. I have a sore ________ and a temperature of 39 degrees.</div>
+                    <div class="answer">الحل: <strong>throat (بلعوم / حلق)</strong></div>
                 </div>
                 <div class="qa-block">
-                    <div class="question">I feel dizzy. I think I am going to ________. <br><strong>الحل: faint</strong>[cite: 3]</div>
+                    <div class="question">سؤال إسقاط: The skin on my legs is very dry so I have to put this ________ on every day.</div>
+                    <div class="answer">الحل: <strong>cream (مرهم / كريم)</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال إسقاط: I feel dizzy. I think I am going to ________.</div>
+                    <div class="answer">الحل: <strong>faint (يُغمى عليّ)</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال إسقاط: We often say Bless you! when somebody ________.</div>
+                    <div class="answer">الحل: <strong>sneezes (يعطس)</strong></div>
                 </div>
 
-                <h3>4. النصائح الصحية العشرة الأفضل</h3>
+                <h3>4. النصائح الصحية العشرة الأفضل (Top Ten Tips)</h3>
                 <div class="qa-block">
-                    <div class="question">________. An average of eight hours a night is about right. <br><strong>الحل: Get enough sleep.</strong>[cite: 3]</div>
+                    <div class="question">سؤال إكمال: ________. An average of eight hours a night is about right.</div>
+                    <div class="answer">الحل: <strong>Get enough sleep.</strong></div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">سؤال إكمال: ________. It's the most important meal in the day.</div>
+                    <div class="answer">الحل: <strong>Never miss breakfast.</strong></div>
                 </div>
             </div>
         </section>
@@ -487,33 +649,33 @@
     </footer>
 
     <script>
-        // فتح النافذة المنبثقة تلقائياً عند فتح الصفحة لمرام
         window.onload = function() {
             setTimeout(openModal, 500);
         };
 
         function openModal() {
-            document.getElementById('msgModal').classList.add('show');
-            // تأثير النجوم عند الفتح
+            document.getElementById('msgModal').className = 'modal-overlay show';
             for(let i=0; i<10; i++) {
                 setTimeout(createSparkle, i * 40);
             }
         }
 
         function closeModal() {
-            document.getElementById('msgModal').classList.remove('show');
+            document.getElementById('msgModal').className = 'modal-overlay';
         }
 
         function switchTab(tabId) {
-            document.querySelectorAll('.content-section').forEach(section => {
-                section.classList.remove('active');
-            });
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                btn.classList.remove('active');
-            });
+            var sections = document.getElementsByClassName('content-section');
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].className = 'content-section';
+            }
+            var buttons = document.getElementsByClassName('tab-btn');
+            for (var i = 0; i < buttons.length; i++) {
+                buttons[i].className = 'tab-btn';
+            }
             
-            document.getElementById(tabId).classList.add('active');
-            event.currentTarget.classList.add('active');
+            document.getElementById(tabId).className = 'content-section active';
+            event.currentTarget.className = 'tab-btn active';
             
             for(let i=0; i<10; i++) {
                 setTimeout(createSparkle, i * 50);
@@ -526,7 +688,7 @@
 
         function createSparkle() {
             const sparkle = document.createElement('div');
-            sparkle.classList.add('sparkle');
+            sparkle.className = 'sparkle';
             sparkle.style.left = Math.random() * window.innerWidth + 'px';
             sparkle.style.top = (window.scrollY + Math.random() * window.innerHeight * 0.5) + 'px';
             sparkle.style.width = sparkle.style.height = Math.random() * 8 + 4 + 'px';
