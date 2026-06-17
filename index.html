@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى قطتي الشاطرة مرام | 2026</title>
+    <style>
+        :root {
+            --pink-light: #fff0f5;
+            --pink-main: #ffb6c1;
+            --pink-dark: #ff69b4;
+            --pink-deep: #c71585;
+            --text-color: #4a2e35;
+            --card-bg: #ffffff;
+            --accent-soft: #ffe4e1;
+        }
+
+        * {
+            box-shadow: none;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--pink-light);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 90px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .sparkle {
+            position: absolute;
+            background: rgba(255, 105, 180, 0.4);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: floatSparkle 1.5s infinite linear;
+            z-index: 1001;
+        }
+
+        @keyframes floatSparkle {
+            0% { transform: translateY(0) scale(0); opacity: 1; }
+            100% { transform: translateY(-100px) scale(1.4); opacity: 0; }
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--pink-main), var(--pink-dark));
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.15);
+            border-bottom: 4px solid var(--pink-deep);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 5px;
+        }
+
+        /* تصميم النافذة المنبثقة (Modal) */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+            padding: 15px;
+        }
+
+        .modal-overlay.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-box {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            max-width: 500px;
+            width: 100%;
+            border: 3px solid var(--pink-dark);
+            box-shadow: 0 10px 25px rgba(199, 21, 133, 0.2);
+            transform: scale(0.8);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: right;
+            position: relative;
+        }
+
+        .modal-overlay.show .modal-box {
+            transform: scale(1);
+        }
+
+        .apology-text {
+            font-size: 1rem;
+            line-height: 1.7;
+            font-weight: bold;
+            color: var(--text-color);
+            margin-bottom: 15px;
+        }
+
+        .english-love {
+            font-family: 'Courier New', Courier, monospace;
+            color: var(--pink-deep);
+            font-weight: bold;
+            background: #fff0f3;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border-left: 3px solid var(--pink-dark);
+            margin-top: 5px;
+            display: inline-block;
+            font-size: 0.85rem;
+            width: 100%;
+            direction: ltr;
+            text-align: left;
+        }
+
+        .close-modal-btn {
+            background: linear-gradient(135deg, var(--pink-dark), var(--pink-deep));
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 15px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.2);
+        }
+
+        .open-msg-btn {
+            background: var(--pink-deep);
+            color: white;
+            border: 1.5px solid white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 8px;
+            display: inline-flex;
+            align-items: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 15px auto;
+            padding: 0 10px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            overflow-x: auto;
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            padding: 4px;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.08);
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+            gap: 4px;
+        }
+
+        .nav-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .tab-btn {
+            flex: 0 0 auto;
+            padding: 12px 16px;
+            border: none;
+            background: none;
+            font-size: 0.95rem;
+            font-weight: bold;
+            color: var(--text-color);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            white-space: nowrap;
+            border-radius: 12px;
+        }
+
+        .tab-btn.active {
+            color: white;
+            background: linear-gradient(135deg, var(--pink-dark), var(--pink-deep));
+            box-shadow: 0 3px 10px rgba(255, 105, 180, 0.25);
+        }
+
+        .content-section {
+            display: none;
+        }
+
+        .content-section.active {
+            display: block;
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: var(--pink-deep);
+            margin: 20px 0 12px 0;
+            border-right: 4px solid var(--pink-dark);
+            padding-right: 8px;
+            font-size: 1.25rem;
+        }
+
+        h3 {
+            color: var(--pink-dark);
+            margin: 15px 0 8px 0;
+            font-size: 1.1rem;
+            border-bottom: 1px dashed var(--pink-main);
+            padding-bottom: 4px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 14px;
+            padding: 16px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.04);
+            border: 1px solid rgba(255, 105, 180, 0.12);
+        }
+
+        .qa-block {
+            background: #fffafb;
+            border: 1px dashed var(--pink-main);
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        .question {
+            font-weight: bold;
+            color: var(--pink-deep);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: flex-start;
+            font-size: 0.95rem;
+        }
+
+        .question::before {
+            content: '🐱';
+            margin-left: 6px;
+            flex-shrink: 0;
+        }
+
+        .answer {
+            padding-right: 10px;
+            border-right: 3px solid #10b981;
+            color: #1e3a8a;
+            background: #f0fdf4;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            word-break: break-word;
+        }
+
+        .info-box {
+            background-color: #fff5f7;
+            border-right: 3.5px solid var(--pink-dark);
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: var(--pink-deep);
+            color: white;
+            font-size: 0.85rem;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0 -3px 10px rgba(0,0,0,0.08);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- النافذة المنبثقة التفاعلية -->
+    <div id="msgModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="apology-text">
+                🐾 مرمري الغالية، كُلش اعتذر منچ حبيبتي لأن مشيت على حچيچ وابتعدت هالفترة وماتواصلت وياچ. ردتچ تصفين بالج للدراسة وما أشغلچ، بس ما عبالي الأيام راح تمر هلكد ثقيلة وبلا طعم وبدون ما أطمن على قطتي الشاطرة. أدري بيچ بطلة وسباعية وماتخافين من الوزاري، وأنا وياچ خطوة بخطوة وما أعوفچ أبد. يلا عيوني، عوفي الزعل على صفحة وتعالي نضمن الـ 100 سوية! 🐾
+                <span class="english-love">"You are my prefix, my suffix, and the only correct answer to all my questions, my smart kitty! 🐱"</span>
+            </div>
+            <button class="close-modal-btn" onclick="closeModal()">قريتها 💖</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>أحلى و اكيت مرمر بهادنيا مياووو🐾 </h1>
+        <button class="open-msg-btn" onclick="openModal()">إفتح الرسالة 💌</button>
+    </header>
+
+    <main>
+        <nav class="nav-tabs">
+            <button class="tab-btn active" onclick="switchTab('tab1')">🐾 ربط الأزمنة والصفات</button>
+            <button class="tab-btn" onclick="switchTab('tab2')">🐾 الضرورة والـ Used to</button>
+            <button class="tab-btn" onclick="switchTab('tab3')">🐾 التعاريف وIF والمنقول</button>
+            <button class="tab-btn" onclick="switchTab('tab4')">🐾 قطع الكتاب (1-5)</button>
+            <button class="tab-btn" onclick="switchTab('tab5')">🐾 الإملاء والأسقاطات</button>
+        </nav>
+
+        <!-- الوحدة الأولى -->
+        <section id="tab1" class="content-section active">
+            <h2>الوحدة الأولى: أدوات ربط الماضي والصفات والعبارات الكمية</h2>
+            <div class="card">
+                <h3>1. أدوات الربط بين الماضي البسيط والمستمر</h3>
+                <div class="qa-block">
+                    <div class="question">قاعدة (While / As): يتبعها ماضي مستمر [was/were + v-ing] والجملة المقابلة ماضي بسيط[cite: 3].</div>
+                    <div class="answer">وزاري: While Ali (have) a shower, somebody (knock) at the front door. <br><strong>الحل: was having / knocked</strong>[cite: 3].</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">قاعدة (When / And): يتبعها ماضي بسيط والجملة المقابلة ماضي مستمر[cite: 3].</div>
+                    <div class="answer">وزاري: I (think) about you and then you (ring) me. <br><strong>الحل: was thinking / rang</strong>[cite: 3].</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري: A thief (take) our clothes while we (swim). <br><strong>الحل: took / were swimming</strong>[cite: 3].</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري: Luckily, Sharifa didn't drive very fast. The child ran into the road. (Join use "when") <br><strong>الحل: Luckily, Sharifa wasn't driving very fast when the child ran into the road.</strong>[cite: 3]</div>
+                </div>
+
+                <h3>2. الاختيار بين صفات (ed / ing)</h3>
+                <div class="qa-block">
+                    <div class="question">القاعدة: نختار (ed) للعاقل بوجود حرف جر أو أداة بعدها مباشرة، و(ing) لغير العاقل أو عاقل بدون حرف جر[cite: 3].</div>
+                    <div class="answer">
+                        وزاري: She is not very (interested / interested) in fashion. <br><strong>الحل: interested</strong>[cite: 3].
+                        <br>وزاري: I saw a very (excited / exciting) film on TV last night. <br><strong>الحل: exciting</strong>[cite: 3].
+                        <br>وزاري: This book is very (bored / boring). <br><strong>الحل: boring</strong>[cite: 3].
+                    </div>
+                </div>
+
+                <h3>3. الاختيار بين الصفة (ful) والظرف (fully)</h3>
+                <div class="qa-block">
+                    <div class="question">القاعدة: fully للتصريف الثالث أو الفعل الرئيسي، وful للاسم أو أفعال الكينونة المتأخرة[cite: 3].</div>
+                    <div class="answer">وزاري: The story was (beautiful / beautifully) written. <br><strong>الحل: beautifully</strong>[cite: 3].</div>
+                </div>
+
+                <h3>4. العبارات الكمية والعبارية</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري: Most smokers (take up / it) as teenagers. (Correct order) <br><strong>الحل: take it up</strong>[cite: 3].</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري: How (much / many) exercise does he take a week? <br><strong>الحل: much</strong>[cite: 3].</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الوحدة الثانية -->
+        <section id="tab2" class="content-section">
+            <h2>الوحدة الثانية: الضرورة، التوقعات، الأفعال السببية والـ Used to</h2>
+            <div class="card">
+                <h3>1. أدوات الضرورة والمنع</h3>
+                <div class="info-box">
+                    • المثبت [must/have to/need to] للأمور الإلزامية كأحزمة الأمان والسرعة المقررة[cite: 3]. <br>• المنع [mustn't] للممنوعات كالتدخين في مراكز الشرطة[cite: 3].
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري: Please put out your cigarette. You (must / mustn't) smoke in the police station. <br><strong>الحل: mustn't</strong>[cite: 3].</div>
+                </div>
+
+                <h3>2. التوقعات (Expectations)</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري: I've studied hard for the test, so I think I'll pass. <br><strong>الحل: So I should pass.</strong>[cite: 3]</div>
+                </div>
+
+                <h3>3. الأفعال السببية (have, get, make)</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري: He asked somebody to cut his hair. (Use: have) <br><strong>الحل: He had his hair cut.</strong>[cite: 3]</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري: The leaves fell because of the wind. (Use: make) <br><strong>الحل: The wind made the leaves fall.</strong>[cite: 3]</div>
+                </div>
+
+                <h3>4. قاعدة (Used to) والمقارنة</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري: (Life / fast) (Use than) <br><strong>الحل: Life is faster than it used to be.</strong>[cite: 3]</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الوحدة الثالثة -->
+        <section id="tab3" class="content-section">
+            <h2>الوحدة الثالثة: التعاريف، قواعد IF، الندم والكلام المنقول</h2>
+            <div class="card">
+                <h3>1. تعاريف المهن</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري: Define a nurse. <br><strong>الحل: A nurse is someone who looks after sick people.</strong>[cite: 3]</div>
+                </div>
+
+                <h3>2. حالات IF الشرطية</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري (حالة 2): If I had lots of money, I (buy) a racehorse. <br><strong>الحل: would buy</strong>[cite: 3].</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري (حالة 3): If I hadn't had the operation, I (die). <br><strong>الحل: would have died</strong>[cite: 3].</div>
+                </div>
+
+                <h3>3. أسلوب الندم والمنقول</h3>
+                <div class="qa-block">
+                    <div class="question">وزاري (ندم): Unfortunately, I lost my phone. (Regret "If only") <br><strong>الحل: If only I hadn't lost my phone.</strong>[cite: 3]</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">وزاري (منقول): "Where are you from?" (Reported question) <br><strong>الحل: She asked me where I was from.</strong>[cite: 3]</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قطع الكتاب -->
+        <section id="tab4" class="content-section">
+            <h2>قطع الكتاب المطلوبة والشاملة لجميع الوحدات (1-5)</h2>
+            <div class="card">
+                <h3>الوحدة الأولى: قطعة عمار</h3>
+                <div class="qa-block">
+                    <div class="question">How did Ammar hurt himself?</div>
+                    <div class="answer">ج: He jumped off a bridge and hit the bottom as the river wasn't deep enough.[cite: 3]</div>
+                </div>
+
+                <h3>الوحدة الثانية والثالثة: رمزي ونجلة</h3>
+                <div class="qa-block">
+                    <div class="question">How did Najla win the Paralympic gold medal?</div>
+                    <div class="answer">ج: She beat the Tokyo 2020 champion 3-1.[cite: 3]</div>
+                </div>
+
+                <h3>الوحدة الخامسة: سميرة المحمود</h3>
+                <div class="qa-block">
+                    <div class="question">Why do interpreters need to read about the subject beforehand?</div>
+                    <div class="answer">ج: To be familiar with the technical terms.[cite: 3]</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الإملاء والأسقاطات -->
+        <section id="tab5" class="content-section">
+            <h2>قسم الإملاء، الأسقاطات والنصائح الصحية العشرة</h2>
+            <div class="card">
+                <h3>1. المفاصل والمعالجات داخل وخارج الجسم</h3>
+                <div class="info-box">
+                    • الذراع: wrist, elbow, shoulder[cite: 3]. <br>• الساق: knee, ankle[cite: 3]. <br>• المعالجات: bandage, cream, medicine, plaster, pills[cite: 3].
+                </div>
+
+                <h3>2. البادئات النافية للصفات (Prefixes)</h3>
+                <div class="info-box">
+                    • moral -> immoral / possible -> impossible[cite: 3] <br>• legal -> illegal / regular -> irregular[cite: 3] <br>• شواذ: popular -> unpopular[cite: 3].
+                </div>
+
+                <h3>3. الأسقاطات الطبية الهامة</h3>
+                <div class="qa-block">
+                    <div class="question">I can't swallow. I have a sore ________. <br><strong>الحل: throat</strong>[cite: 3]</div>
+                </div>
+                <div class="qa-block">
+                    <div class="question">I feel dizzy. I think I am going to ________. <br><strong>الحل: faint</strong>[cite: 3]</div>
+                </div>
+
+                <h3>4. النصائح الصحية العشرة الأفضل</h3>
+                <div class="qa-block">
+                    <div class="question">________. An average of eight hours a night is about right. <br><strong>الحل: Get enough sleep.</strong>[cite: 3]</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        🐾 مرام الغالية.. عيونچ لا تشيل هم، امسحي الزعل والـ 100 محجوزة لچ وأني وياچ خطوة بخطوة مياو 🐾
+    </footer>
+
+    <script>
+        // فتح النافذة المنبثقة تلقائياً عند فتح الصفحة لمرام
+        window.onload = function() {
+            setTimeout(openModal, 500);
+        };
+
+        function openModal() {
+            document.getElementById('msgModal').classList.add('show');
+            // تأثير النجوم عند الفتح
+            for(let i=0; i<10; i++) {
+                setTimeout(createSparkle, i * 40);
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('msgModal').classList.remove('show');
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+            
+            for(let i=0; i<10; i++) {
+                setTimeout(createSparkle, i * 50);
+            }
+
+            if (navigator.vibrate) {
+                navigator.vibrate(20); 
+            }
+        }
+
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            sparkle.style.left = Math.random() * window.innerWidth + 'px';
+            sparkle.style.top = (window.scrollY + Math.random() * window.innerHeight * 0.5) + 'px';
+            sparkle.style.width = sparkle.style.height = Math.random() * 8 + 4 + 'px';
+            document.body.appendChild(sparkle);
+            
+            setTimeout(() => {
+                sparkle.remove();
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
